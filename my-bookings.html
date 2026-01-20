@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View and manage your travel bookings with Sunway Travel">
+    <title>My Bookings - Sunway Travel</title>
+    <link rel="stylesheet" href="styles.css"><style>
+       
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Sunway Travel</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="why-us.html" class="nav-link">Why Us</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="corporate.html" class="nav-link">Corporate Travel</a></li>
+                <li><a href="products.html" class="nav-link">Packages</a></li>
+                <li><a href="insurance.html" class="nav-link">Travel Insurance</a></li>
+                <li><a href="promotions.html" class="nav-link">Airline Promotion</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                <li><a href="my-bookings.html" class="nav-link active">My Bookings</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-banner">
+        <div class="marquee-content">
+            <span>✈️ Travel with our agency!</span>
+            <span>🚢 Resorts World Cruises - Ex-Port Klang / Melaka / Singapore</span>
+            <span>🌏 International Packages from RM363 - Asia, Europe, Middle East & More</span>
+            <span>🏝️ Domestic Packages from RM448 - Explore Malaysia</span>
+            <span>🛡️ Travel Insurance - MSIG & Takaful Ikhlas</span>
+            <span>🏢 Corporate Travel & MICE Solutions</span>
+        </div>
+    </div>
+
+    <!-- My Bookings -->
+    <div class="bookings-container">
+        <div class="bookings-header">
+            <h1>My Bookings</h1>
+            <p>View and manage your travel bookings</p>
+        </div>
+
+        <div id="bookingsGrid" class="bookings-grid">
+            <!-- Bookings will be populated by JavaScript -->
+        </div>
+
+        <div id="emptyState" class="empty-state" style="display: none;">
+            <h2>📭 No Bookings Yet</h2>
+            <p>You haven't made any bookings yet. Explore our amazing packages!</p>
+            <a href="products.html" class="btn btn-primary" style="margin-top: 2rem;">Browse Packages</a>
+        </div>
+    </div>
+
+    <!-- Cancel Confirmation Modal -->
+    <div class="modal" id="cancelModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Cancel Booking</h3>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure you want to cancel this booking?</p>
+                <p style="color: var(--text-secondary); margin-top: 1rem;">Booking ID: <strong
+                        id="cancelBookingId"></strong></p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="cancelModalClose" style="flex: 1;">No, Keep It</button>
+                <button class="btn btn-primary" id="confirmCancel"
+                    style="flex: 1; background: var(--secondary-color);">Yes, Cancel Booking</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sunway Travel Sdn. Bhd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="my-bookings.js"></script>
+</body>
+
+</html>

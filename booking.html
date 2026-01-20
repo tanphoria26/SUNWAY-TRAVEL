@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your Malaysia travel package with Sunway Travel">
+    <title>Book Package - Sunway Travel</title>
+    <link rel="stylesheet" href="styles.css"><style>
+
+    </style>
+</head>
+
+<body>
+ <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Sunway Travel</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="why-us.html" class="nav-link">Why Us</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="corporate.html" class="nav-link">Corporate Travel</a></li>
+                <li><a href="products.html" class="nav-link">Packages</a></li>
+                <li><a href="insurance.html" class="nav-link">Travel Insurance</a></li>
+                <li><a href="promotions.html" class="nav-link">Airline Promotion</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-banner">
+        <div class="marquee-content">
+            <span>✈️ Travel with our agency!</span>
+            <span>🚢 Resorts World Cruises - Ex-Port Klang / Melaka / Singapore</span>
+            <span>🌏 International Packages from RM363 - Asia, Europe, Middle East & More</span>
+            <span>🏝️ Domestic Packages from RM448 - Explore Malaysia</span>
+            <span>🛡️ Travel Insurance - MSIG & Takaful Ikhlas</span>
+            <span>🏢 Corporate Travel & MICE Solutions</span>
+        </div>
+    </div>
+
+    <!-- Booking Form -->
+    <div class="booking-container">
+        <div class="booking-header">
+            <h1>Complete Your Booking</h1>
+            <p>Fill in your details to confirm your travel package</p>
+        </div>
+
+        <div class="success-message" id="successMessage">
+            ✅ Booking confirmed! Redirecting to your bookings...
+        </div>
+
+        <div class="booking-grid">
+            <!-- Package Summary -->
+            <div class="package-summary">
+                <h3>Package Summary</h3>
+                <div class="summary-item">
+                    <span>Package:</span>
+                    <strong id="summaryPackage">-</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Location:</span>
+                    <strong id="summaryLocation">-</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Duration:</span>
+                    <strong id="summaryDuration">-</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Features:</span>
+                    <strong id="summaryFeatures">-</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Price per person:</span>
+                    <strong id="summaryPrice">RM 0</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Number of travelers:</span>
+                    <strong id="summaryTravelers">1</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Total Amount:</span>
+                    <strong id="summaryTotal">RM 0</strong>
+                </div>
+            </div>
+
+            <!-- Booking Form -->
+            <div class="booking-form">
+                <form id="bookingForm">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+                        <div class="form-group">
+                            <label class="form-label">Full Name *</label>
+                            <input type="text" id="customerName" class="form-input" required
+                                placeholder="Enter your full name">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Email *</label>
+                                <input type="email" id="customerEmail" class="form-input" required
+                                    placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone *</label>
+                                <input type="tel" id="customerPhone" class="form-input" required
+                                    placeholder="+60123456789">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Address</label>
+                            <input type="text" id="customerAddress" class="form-input"
+                                placeholder="Your address (optional)">
+                        </div>
+                    </div>
+
+                    <!-- Travel Details -->
+                    <div class="form-section">
+                        <h3>✈️ Travel Details</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Travel Date *</label>
+                                <input type="date" id="travelDate" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Number of Travelers *</label>
+                                <input type="number" id="travelers" class="form-input" min="1" max="20" value="1"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Special Requests</label>
+                            <textarea id="specialRequests" class="form-textarea"
+                                placeholder="Any special requirements or requests? (optional)"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">
+                        Confirm Booking
+                    </button>
+                    <a href="products.html" class="btn btn-secondary"
+                        style="width: 100%; margin-top: 1rem; display: block; text-align: center;">
+                        ← Back to Packages
+                    </a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sunway Travel Sdn. Bhd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="booking.js"></script>
+</body>
+
+</html>
